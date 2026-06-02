@@ -1,0 +1,13 @@
+aiofiles==25.1.0
+autogen-agentchat==0.7.5
+autogen-core==0.7.5
+autogen-ext==0.7.5
+markitdown==0.1.5
+openai==2.38.0
+openai-whisper==20250625
+opencv-python-headless==4.13.0.92
+playwright==1.60.0
+pyautogen==0.10.0
+pydantic==2.13.4
+pydantic_core==2.46.4
+tiktoken==0.13.0
